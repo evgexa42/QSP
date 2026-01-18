@@ -1,0 +1,22 @@
+# housing
+pl 'Жильё: '+$home+'.'
+act 'Снять комнату в Таирово (3000)':
+  if money >= 3000:
+    money = money - 3000
+    $home = 'kyiv_room'
+  end
+end
+act 'Снять койко-место (1000)':
+  if money >= 1000:
+    money = money - 1000
+    $home = 'bedspace'
+  end
+end
+act 'Сон в парке (риск)':
+  sleep = sleep + 20
+  rep_neighbors = rep_neighbors - 1
+end
+act 'Назад':
+  goto 'map'
+end
+

@@ -1,0 +1,10 @@
+# kyiv_bakery
+pl 'Пекарня.'
+act 'Подработка':
+  money = money + 110
+  skill_cook = skill_cook + 1
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

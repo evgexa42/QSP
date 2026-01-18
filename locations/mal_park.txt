@@ -1,0 +1,9 @@
+# mal_park
+pl 'Тихий сквер.'
+act 'Отдохнуть':
+  sleep = sleep + 10
+end
+act 'Назад':
+  goto 'malina'
+end
+

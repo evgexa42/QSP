@@ -1,0 +1,14 @@
+# ark_beach_vip
+pl 'VIP-зона: доступ по репутации.'
+act 'Попытаться пройти':
+  if rep_arkadia >= 3:
+    money = money - 500
+    rep_arkadia = rep_arkadia + 1
+  else
+    rep_arkadia = rep_arkadia - 1
+  end
+end
+act 'Назад':
+  goto 'arkadia'
+end
+

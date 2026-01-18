@@ -1,0 +1,10 @@
+# per_store
+pl 'Магазин у дома.'
+act 'Подработка на складе':
+  money = money + 80
+  skill_str = skill_str + 1
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

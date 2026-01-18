@@ -1,0 +1,10 @@
+# ark_trade
+pl 'Пляжная торговля: вода, кремы.'
+act 'Подработка':
+  money = money + 120
+  skill_courier = skill_courier + 1
+end
+act 'Назад':
+  goto 'arkadia'
+end
+

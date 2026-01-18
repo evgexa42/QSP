@@ -1,0 +1,10 @@
+# mal_flowers
+pl 'Цветочный киоск у мемориала.'
+act 'Подработка':
+  money = money + 70
+  rep_humanity = rep_humanity + 1
+end
+act 'Назад':
+  goto 'malina'
+end
+

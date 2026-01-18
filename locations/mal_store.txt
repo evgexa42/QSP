@@ -1,0 +1,12 @@
+# mal_store
+pl 'Небольшой магазин.'
+act 'Купить еду (100)':
+  if money >= 100:
+    money = money - 100
+    hunger = hunger + 20
+  end
+end
+act 'Назад':
+  goto 'malina'
+end
+

@@ -1,0 +1,13 @@
+# ark_beach_free
+pl 'Бесплатный пляж: шум, спорт, серф-шум волн.'
+act 'Плавать':
+  skill_swim = skill_swim + 1
+  hygiene = hygiene - 5
+end
+act 'Отдыхать':
+  sleep = sleep + 10
+end
+act 'Назад':
+  goto 'arkadia'
+end
+

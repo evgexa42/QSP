@@ -1,0 +1,10 @@
+# per_sport
+pl 'Спортплощадка между домами.'
+act 'Тренироваться':
+  skill_str = skill_str + 1
+  skill_agi = skill_agi + 1
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

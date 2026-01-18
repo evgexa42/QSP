@@ -1,0 +1,10 @@
+# mal_pharmacy
+pl 'Аптека: спокойная работа.'
+act 'Подработка':
+  money = money + 90
+  rep_humanity = rep_humanity + 1
+end
+act 'Назад':
+  goto 'malina'
+end
+

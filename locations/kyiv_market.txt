@@ -1,0 +1,12 @@
+# kyiv_market
+pl 'Рынок: свои продавцы.'
+act 'Покупка еды (110)':
+  if money >= 110:
+    money = money - 110
+    hunger = hunger + 20
+  end
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

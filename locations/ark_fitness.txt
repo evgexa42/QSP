@@ -1,0 +1,10 @@
+# ark_fitness
+pl 'Фитнес-зона у моря.'
+act 'Тренировка силы':
+  skill_str = skill_str + 1
+  sleep = sleep - 5
+end
+act 'Назад':
+  goto 'arkadia'
+end
+
