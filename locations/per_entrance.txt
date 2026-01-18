@@ -1,0 +1,10 @@
+# per_entrance
+pl 'Подъезды: редкие просьбы.'
+act 'Починить лампу':
+  money = money + 50
+  rep_neighbors = rep_neighbors + 1
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

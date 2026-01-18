@@ -1,0 +1,10 @@
+# kyiv_service
+pl 'Сервис бытовой.'
+act 'Подработка':
+  money = money + 100
+  skill_agi = skill_agi + 1
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

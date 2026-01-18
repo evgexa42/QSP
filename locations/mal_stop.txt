@@ -1,0 +1,9 @@
+# mal_stop
+pl 'Остановка: редкие автобусы.'
+act 'Подождать транспорт':
+  hour = hour + 1
+end
+act 'Назад':
+  goto 'malina'
+end
+

@@ -1,0 +1,17 @@
+# ark_jk
+pl 'Дорогие ЖК: консьерж и камеры.'
+act 'Подработка клининг (девушки)':
+  if $gender = 'f':
+    money = money + 180
+    skill_maid = skill_maid + 1
+  end
+end
+act 'Сдать жильё посуточно (если есть)':
+  if $home = 'ark_apartment':
+    money = money + 800
+  end
+end
+act 'Назад':
+  goto 'arkadia'
+end
+

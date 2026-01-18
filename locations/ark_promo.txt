@@ -1,0 +1,10 @@
+# ark_promo
+pl 'Промо-офис: события и вечеринки.'
+act 'Помочь с рассадкой':
+  money = money + 200
+  rep_arkadia = rep_arkadia + 1
+end
+act 'Назад':
+  goto 'arkadia'
+end
+

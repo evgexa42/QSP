@@ -1,0 +1,12 @@
+# kyiv_gym
+pl 'Спортзал.'
+act 'Тренировка (100)':
+  if money >= 100:
+    money = money - 100
+    skill_str = skill_str + 1
+  end
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

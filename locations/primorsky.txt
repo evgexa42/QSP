@@ -1,0 +1,43 @@
+# primorsky
+pl 'Приморский район: Дерибасовская и Молдованка. Днём туристы и работа, ночью бары и контроль.'
+pl 'Цены: еда 120-250, такси 120-200, аренда 3500-9000, развлечения 200-600.'
+pl 'NPC: турист, гид, музыкант, официант, бармен, охрана, таксист, дворник, мастер, промоутер.'
+pl 'День/ночь: ночью больше проверок и клубов (пик 19-23), днём больше подработок.'
+
+act 'POI: Дерибасовская прогулка':
+  goto 'prim_deribas'
+end
+act 'POI: Кафе на углу':
+  goto 'prim_cafe'
+end
+act 'POI: Бар средней руки':
+  goto 'prim_bar'
+end
+act 'POI: Уличные музыканты':
+  goto 'prim_music'
+end
+act 'POI: Сувенирка':
+  goto 'prim_souvenir'
+end
+act 'POI: Рынок Молдованки':
+  goto 'prim_market'
+end
+act 'POI: Дворики Молдованки':
+  goto 'prim_yard'
+end
+act 'POI: Мастерская ремонта':
+  goto 'prim_fix'
+end
+act 'POI: Промо-точка клубов':
+  goto 'prim_promo'
+end
+act 'POI: Рынок еды':
+  goto 'prim_food'
+end
+act 'Сюжетные линии района':
+  goto 'prim_story'
+end
+act 'Назад':
+  goto 'map'
+end
+

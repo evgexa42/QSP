@@ -1,0 +1,67 @@
+# map
+pl 'Карта Одессы: Приморский (Дерибасовская и Молдованка), Аркадия, Пересыпский (Котовского), Малиновский, Киевский (Таирово).'
+pl 'Транспорт: маршрутки и трамваи связывают районы; пробки на въездах, пересадки у центра. Край карты — Котовского, дорога туда занимает время.'
+
+act 'Время и состояние':
+  goto 'time_tick'
+end
+act 'Потребности':
+  goto 'needs_tick'
+end
+act 'Телефон':
+  goto 'phone'
+end
+act 'Отношения':
+  goto 'relations'
+end
+act 'Навыки':
+  goto 'skills'
+end
+act 'Случайные события':
+  goto 'random_events'
+end
+act 'Жильё':
+  goto 'housing'
+end
+act 'Техника':
+  goto 'tech_store'
+end
+act 'Одежда':
+  goto 'clothing_shop'
+end
+act 'Армия':
+  goto 'army'
+end
+act 'Криминальная ветка (абстрактно)':
+  goto 'crime_path'
+end
+act 'Сохранить/Загрузить':
+  goto 'save_load'
+end
+
+act 'Приморский: Дерибасовская+Молдованка':
+  $from = 'map'
+  $dest = 'primorsky'
+  goto 'transport'
+end
+act 'Аркадия':
+  $from = 'map'
+  $dest = 'arkadia'
+  goto 'transport'
+end
+act 'Пересыпский: Котовского':
+  $from = 'map'
+  $dest = 'peresyp'
+  goto 'transport'
+end
+act 'Малиновский':
+  $from = 'map'
+  $dest = 'malina'
+  goto 'transport'
+end
+act 'Киевский: Таирово':
+  $from = 'map'
+  $dest = 'kyiv'
+  goto 'transport'
+end
+

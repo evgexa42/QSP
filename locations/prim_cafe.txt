@@ -1,0 +1,23 @@
+# prim_cafe
+pl 'Кафе с видом на улицу. Работа официантом и поваром.'
+act 'Подработка официантом':
+  money = money + 150
+  skill_waiter = skill_waiter + 1
+  hunger = hunger - 5
+end
+act 'Подработка поваром':
+  money = money + 170
+  skill_cook = skill_cook + 1
+  hunger = hunger - 5
+end
+act 'Покушать (150)':
+  if money >= 150:
+    money = money - 150
+    hunger = hunger + 30
+    thirst = thirst + 20
+  end
+end
+act 'Назад':
+  goto 'primorsky'
+end
+

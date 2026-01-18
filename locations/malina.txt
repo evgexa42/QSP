@@ -1,0 +1,43 @@
+# malina
+pl 'Малиновский: медучреждение и мемориальная зона, тишина и помощь.'
+pl 'Цены: еда 90-160, такси 120-220, аренда 2800-6500, развлечения 80-150.'
+pl 'NPC: врач, медсестра, волонтёр, охранник, смотритель, продавец цветов, посетитель, аптекарь, водитель, соцработник.'
+pl 'День/ночь: ночью тише, меньше транспорта.'
+
+act 'POI: Больница приёмное':
+  goto 'mal_hospital'
+end
+act 'POI: Волонтёрский штаб':
+  goto 'mal_volunteer'
+end
+act 'POI: Аптека':
+  goto 'mal_pharmacy'
+end
+act 'POI: Цветочный киоск':
+  goto 'mal_flowers'
+end
+act 'POI: Мемориальный парк':
+  goto 'mal_memorial'
+end
+act 'POI: Остановка':
+  goto 'mal_stop'
+end
+act 'POI: Тихий сквер':
+  goto 'mal_park'
+end
+act 'POI: Магазин':
+  goto 'mal_store'
+end
+act 'POI: Служебная зона':
+  goto 'mal_service'
+end
+act 'POI: Кофейня для персонала':
+  goto 'mal_coffee'
+end
+act 'Сюжетные линии района':
+  goto 'mal_story'
+end
+act 'Назад':
+  goto 'map'
+end
+

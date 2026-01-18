@@ -1,0 +1,22 @@
+# army
+pl 'Армия: только легальная ветка. Учёт, медкомиссия, ожидание, служба.'
+act 'Встать на учёт':
+  $legal_status = 'registered'
+  rep_police = rep_police + 1
+end
+act 'Пройти медкомиссию':
+  if $legal_status = 'registered':
+    $army_status = 'med_ok'
+  end
+end
+act 'Начать службу':
+  if $army_status = 'med_ok':
+    $army_status = 'serving'
+    money = money + 500
+    rep_police = rep_police + 2
+  end
+end
+act 'Назад':
+  goto 'map'
+end
+

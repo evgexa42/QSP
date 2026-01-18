@@ -1,0 +1,15 @@
+# prim_market
+pl 'Рынок Молдованки. Местные знают друг друга.'
+act 'Сдать бутылки (30)':
+  money = money + 30
+  rep_neighbors = rep_neighbors + 1
+end
+act 'Копаться в мусорке (риск)':
+  money = money + 20
+  hygiene = hygiene - 10
+  rep_neighbors = rep_neighbors - 1
+end
+act 'Назад':
+  goto 'primorsky'
+end
+

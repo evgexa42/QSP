@@ -1,0 +1,17 @@
+# prim_yard
+pl 'Дворики Молдованки. Соседи и просьбы.'
+act 'Помочь с переносом мебели':
+  money = money + 80
+  rep_neighbors = rep_neighbors + 1
+  skill_str = skill_str + 1
+end
+act 'Соседская просьба (сюжет)':
+  if flag_p1 = 0:
+    flag_p1 = 1
+    rep_neighbors = rep_neighbors + 2
+  end
+end
+act 'Назад':
+  goto 'primorsky'
+end
+

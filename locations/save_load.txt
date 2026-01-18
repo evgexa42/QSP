@@ -1,0 +1,10 @@
+# save_load
+act 'Сохранить':
+  savegame
+end
+act 'Загрузить':
+  loadgame
+end
+act 'Назад':
+  goto 'map'
+end

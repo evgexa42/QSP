@@ -1,0 +1,9 @@
+# kyiv_park
+pl 'Парк: прогулки и свидания.'
+act 'Свидание с NPC0':
+  rel_npc0 = rel_npc0 + 1
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

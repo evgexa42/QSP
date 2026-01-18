@@ -1,0 +1,32 @@
+# phone
+pl 'Телефон: '+$phone+'. Контакты и доставка зависят от устройства.'
+act 'Купить кнопочный (300)':
+  if money >= 300:
+    money = money - 300
+    $phone = 'button'
+  end
+  goto 'phone'
+end
+act 'Купить смартфон (1200)':
+  if money >= 1200:
+    money = money - 1200
+    $phone = 'smart'
+  end
+  goto 'phone'
+end
+act 'Доставка еды (смартфон)':
+  if $phone = 'smart' and money >= 200:
+    money = money - 200
+    hunger = hunger + 30
+    thirst = thirst + 20
+  end
+  goto 'phone'
+end
+act 'Позвонить NPC-0 (парк)':
+  rel_npc0 = rel_npc0 + 1
+  pl 'Договорились встретиться в парке. Дружба +1.'
+end
+act 'Назад':
+  goto 'map'
+end
+

@@ -1,0 +1,12 @@
+# kyiv_coffee
+pl 'Уютная кофейня.'
+act 'Кофе (90)':
+  if money >= 90:
+    money = money - 90
+    thirst = thirst + 15
+  end
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

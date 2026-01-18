@@ -1,0 +1,43 @@
+# kyiv
+pl 'Киевский (Таирово): спокойная повседневка, магазины, спорт, парки.'
+pl 'Цены: еда 100-180, такси 120-200, аренда 3000-7000, развлечения 120-300.'
+pl 'NPC: семейная пара, подросток, тренер, учитель, продавец, курьер, охранник, врач, мастер, админ ТЦ.'
+pl 'День/ночь: ночью тихо, основные активности днём.'
+
+act 'POI: Торговый центр':
+  goto 'kyiv_mall'
+end
+act 'POI: Рынок':
+  goto 'kyiv_market'
+end
+act 'POI: Поликлиника':
+  goto 'kyiv_clinic'
+end
+act 'POI: Спортзал':
+  goto 'kyiv_gym'
+end
+act 'POI: Парк':
+  goto 'kyiv_park'
+end
+act 'POI: Кофейня':
+  goto 'kyiv_coffee'
+end
+act 'POI: Склад':
+  goto 'kyiv_warehouse'
+end
+act 'POI: Двор':
+  goto 'kyiv_yard'
+end
+act 'POI: Пекарня':
+  goto 'kyiv_bakery'
+end
+act 'POI: Сервис':
+  goto 'kyiv_service'
+end
+act 'Сюжетные линии района':
+  goto 'kyiv_story'
+end
+act 'Назад':
+  goto 'map'
+end
+
