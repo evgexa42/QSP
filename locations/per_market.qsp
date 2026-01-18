@@ -1,0 +1,13 @@
+# per_market
+pl 'Локальный рынок: дешевле, проще.'
+act 'Покупка еды (90)':
+  if money >= 90:
+    money = money - 90
+    hunger = hunger + 20
+    thirst = thirst + 10
+  end
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

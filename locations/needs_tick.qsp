@@ -1,0 +1,18 @@
+# needs_tick
+hunger = hunger - 5
+thirst = thirst - 6
+sleep = sleep - 4
+hygiene = hygiene - 3
+if hunger < 0: hunger = 0
+if thirst < 0: thirst = 0
+if sleep < 0: sleep = 0
+if hygiene < 0: hygiene = 0
+if hunger < 20 or thirst < 20 or sleep < 20:
+  health = health - 2
+end
+if health < 0: health = 0
+pl 'Потребности: еда '+hunger+', вода '+thirst+', сон '+sleep+', гигиена '+hygiene+', здоровье '+health+'.'
+act 'Назад':
+  goto 'map'
+end
+

@@ -1,0 +1,10 @@
+# per_service
+pl 'Ремонтная точка: телефоны и быт.'
+act 'Помочь мастеру':
+  money = money + 80
+  skill_agi = skill_agi + 1
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

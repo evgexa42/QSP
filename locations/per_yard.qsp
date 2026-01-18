@@ -1,0 +1,10 @@
+# per_yard
+pl 'Дворы: соседи, спокойный разговор.'
+act 'Помочь по хозяйству':
+  money = money + 60
+  rep_neighbors = rep_neighbors + 1
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

@@ -1,0 +1,35 @@
+# transport
+if hour >= curfew_start or hour < curfew_end:
+  pl 'Комендантский час. Перемещения ограничены. Можно ждать или идти пешком с риском.'
+  act 'Подождать час':
+    goto 'time_tick'
+  end
+  act 'Рискнуть пешком (усталость + риск)':
+    sleep = sleep - 10
+    rep_police = rep_police - 1
+    goto $dest
+  end
+else
+  pl 'Выбор транспорта. Время в пути зависит от расстояния.'
+  act 'Пешком (дёшево, дольше)':
+    hour = hour + 2
+    sleep = sleep - 8
+    goto $dest
+  end
+  act 'Маршрутка (средне)':
+    money = money - 40
+    hour = hour + 1
+    goto $dest
+  end
+  act 'Трамвай (дёшево, медленно)':
+    money = money - 20
+    hour = hour + 2
+    goto $dest
+  end
+  act 'Такси (дорого, быстро)':
+    money = money - 120
+    hour = hour + 1
+    goto $dest
+  end
+end
+

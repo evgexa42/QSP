@@ -1,0 +1,10 @@
+# per_school
+pl 'Школа/садик: помощь с перевозкой.'
+act 'Подработка':
+  money = money + 70
+  rep_peresyp = rep_peresyp + 1
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

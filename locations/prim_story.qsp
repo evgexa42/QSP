@@ -1,0 +1,40 @@
+# prim_story
+pl '6 сюжетных линий района (завязка → выбор → последствия).'
+act 'Шумный бар под окнами (выбор)':
+  if flag_p2 = 0:
+    flag_p2 = 1
+    rep_neighbors = rep_neighbors + 1
+    rep_club = rep_club - 1
+  end
+end
+act 'Потерянная сумка туриста':
+  if flag_p3 = 0:
+    flag_p3 = 1
+    money = money + 100
+    rep_primorsky = rep_primorsky + 2
+  end
+end
+act 'Помочь курьеру в центре':
+  if flag_p4 = 0:
+    flag_p4 = 1
+    skill_courier = skill_courier + 1
+    money = money + 80
+  end
+end
+act 'Устроиться в кафе получше':
+  if flag_p5 = 0:
+    flag_p5 = 1
+    rep_primorsky = rep_primorsky + 1
+  end
+end
+act 'Клубный конфликт (избежать)':
+  if flag_p6 = 0:
+    flag_p6 = 1
+    rep_club = rep_club - 1
+    rep_police = rep_police + 1
+  end
+end
+act 'Назад':
+  goto 'primorsky'
+end
+

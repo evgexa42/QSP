@@ -1,0 +1,13 @@
+# prim_food
+pl 'Еда с рынка: цены ниже центра.'
+act 'Поесть (120)':
+  if money >= 120:
+    money = money - 120
+    hunger = hunger + 25
+    thirst = thirst + 15
+  end
+end
+act 'Назад':
+  goto 'primorsky'
+end
+

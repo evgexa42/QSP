@@ -1,0 +1,18 @@
+# prim_music
+pl 'Уличные музыканты, звук гитары и саксофона.'
+act 'Играть на гитаре':
+  if $guitar = 'yes':
+    money = money + 50
+    rep_primorsky = rep_primorsky + 1
+  end
+end
+act 'Купить гитару (800)':
+  if money >= 800:
+    money = money - 800
+    $guitar = 'yes'
+  end
+end
+act 'Назад':
+  goto 'primorsky'
+end
+

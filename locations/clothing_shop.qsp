@@ -1,0 +1,18 @@
+# clothing_shop
+pl 'Одежда: обнови гардероб.'
+act 'Купить мужской комплект (400)':
+  if money >= 400 and $gender = 'm':
+    money = money - 400
+    $clothes = 'мужской комплект'
+  end
+end
+act 'Купить женский комплект (400)':
+  if money >= 400 and $gender = 'f':
+    money = money - 400
+    $clothes = 'женский комплект'
+  end
+end
+act 'Назад':
+  goto 'map'
+end
+

@@ -1,0 +1,10 @@
+# kyiv_yard
+pl 'Двор: соседские квесты.'
+act 'Помочь соседям':
+  money = money + 70
+  rep_neighbors = rep_neighbors + 1
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

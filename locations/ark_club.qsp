@@ -1,0 +1,19 @@
+# ark_club
+pl 'Лакшери-клуб. Вечером пик.'
+act 'Вход (600)':
+  if money >= 600 and hour >= club_peak_start and hour <= club_peak_end:
+    money = money - 600
+    rep_club = rep_club + 2
+    rep_arkadia = rep_arkadia + 1
+  end
+end
+act 'Работа хостом (вечер)':
+  if hour >= 18 and hour <= 23:
+    money = money + 250
+    rep_club = rep_club + 1
+  end
+end
+act 'Назад':
+  goto 'arkadia'
+end
+

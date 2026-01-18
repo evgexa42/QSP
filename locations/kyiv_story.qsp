@@ -1,0 +1,42 @@
+# kyiv_story
+pl '6 сюжетных линий Киевского.'
+act 'Стабильная работа в магазине':
+  if flag_t1 = 0:
+    flag_t1 = 1
+    money = money + 100
+  end
+end
+act 'Домашняя просьба соседей':
+  if flag_t2 = 0:
+    flag_t2 = 1
+    rep_neighbors = rep_neighbors + 2
+  end
+end
+act 'Открыть маленький бизнес':
+  if flag_t3 = 0:
+    flag_t3 = 1
+    money = money - 300
+    rep_kyiv = rep_kyiv + 2
+  end
+end
+act 'Поддержка школы':
+  if flag_t4 = 0:
+    flag_t4 = 1
+    rep_humanity = rep_humanity + 1
+  end
+end
+act 'Семейная линия':
+  if flag_t5 = 0:
+    flag_t5 = 1
+    rel_npc0 = rel_npc0 + 2
+  end
+end
+act 'Долгая цель: накопить на жильё':
+  if flag_t6 = 0:
+    flag_t6 = 1
+  end
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

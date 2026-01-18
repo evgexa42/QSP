@@ -1,0 +1,122 @@
+# start
+if 0:
+  pl 'tech: init core stats'
+end
+money = 500
+hour = 9
+day = 1
+month = 3
+year = 2025
+season = 1
+curfew_start = 23
+curfew_end = 5
+club_peak_start = 19
+club_peak_end = 23
+
+hunger = 70
+thirst = 70
+sleep = 70
+hygiene = 70
+health = 70
+
+$gender = ''
+$home = 'bedspace'
+$clothes = ''
+$phone = 'none'
+$pc = 'none'
+$camera = 'none'
+$mic = 'none'
+$guitar = 'none'
+$job = 'none'
+$legal_status = 'none'
+$army_status = 'none'
+$partner = 'none'
+
+skill_waiter = 0
+skill_cook = 0
+skill_courier = 0
+skill_maid = 0
+skill_str = 0
+skill_agi = 0
+skill_swim = 0
+skill_shoot = 0
+
+rep_primorsky = 0
+rep_arkadia = 0
+rep_peresyp = 0
+rep_malina = 0
+rep_kyiv = 0
+rep_police = 0
+rep_club = 0
+rep_neighbors = 0
+rep_humanity = 0
+
+rel_npc0 = 0
+rel_npc1 = 0
+rel_npc2 = 0
+rel_npc3 = 0
+rel_npc4 = 0
+rel_npc5 = 0
+rel_npc6 = 0
+rel_npc7 = 0
+rel_npc8 = 0
+rel_npc9 = 0
+rel_npc10 = 0
+rel_npc11 = 0
+rel_npc12 = 0
+rel_npc13 = 0
+rel_npc14 = 0
+rel_npc15 = 0
+rel_npc16 = 0
+rel_npc17 = 0
+rel_npc18 = 0
+rel_npc19 = 0
+
+flag_p1 = 0
+flag_p2 = 0
+flag_p3 = 0
+flag_p4 = 0
+flag_p5 = 0
+flag_p6 = 0
+flag_a1 = 0
+flag_a2 = 0
+flag_a3 = 0
+flag_a4 = 0
+flag_a5 = 0
+flag_a6 = 0
+flag_k1 = 0
+flag_k2 = 0
+flag_k3 = 0
+flag_k4 = 0
+flag_k5 = 0
+flag_k6 = 0
+flag_m1 = 0
+flag_m2 = 0
+flag_m3 = 0
+flag_m4 = 0
+flag_m5 = 0
+flag_m6 = 0
+flag_t1 = 0
+flag_t2 = 0
+flag_t3 = 0
+flag_t4 = 0
+flag_t5 = 0
+flag_t6 = 0
+
+menstrual_day = 0
+pregnancy = 0
+
+pl 'Одесса, утро. Город живёт между тревогами и привычной жизнью. Ты выбираешь, кем быть.'
+act 'Мужчина':
+  $gender = 'm'
+  $clothes = 'джинсы+куртка'
+  $legal_status = 'not_registered'
+  goto 'map'
+end
+act 'Женщина':
+  $gender = 'f'
+  $clothes = 'платье+куртка'
+  $legal_status = 'n/a'
+  goto 'map'
+end
+

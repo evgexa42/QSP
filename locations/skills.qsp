@@ -1,0 +1,22 @@
+# skills
+pl 'Навыки: официант '+skill_waiter+', повар '+skill_cook+', курьер '+skill_courier+', горничная '+skill_maid+', сила '+skill_str+', ловкость '+skill_agi+', плаванье '+skill_swim+', стрельба '+skill_shoot+'.'
+act 'Тренировка силы (спортплощадка)':
+  skill_str = skill_str + 1
+  sleep = sleep - 5
+end
+act 'Тренировка ловкости (площадка)':
+  skill_agi = skill_agi + 1
+  sleep = sleep - 5
+end
+act 'Плаванье (море/бассейн)':
+  skill_swim = skill_swim + 1
+  hygiene = hygiene - 5
+end
+act 'Тир (стрельба)':
+  skill_shoot = skill_shoot + 1
+  money = money - 80
+end
+act 'Назад':
+  goto 'map'
+end
+

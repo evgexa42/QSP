@@ -1,0 +1,43 @@
+# per_story
+pl '6 сюжетных линий Пересыпского.'
+act 'Достать редкую вещь из центра':
+  if flag_k1 = 0:
+    flag_k1 = 1
+    money = money + 120
+    rep_peresyp = rep_peresyp + 1
+  end
+end
+act 'Успеть на последний транспорт':
+  if flag_k2 = 0:
+    flag_k2 = 1
+    rep_peresyp = rep_peresyp + 1
+  end
+end
+act 'Наладить связи со старожилами':
+  if flag_k3 = 0:
+    flag_k3 = 1
+    rep_neighbors = rep_neighbors + 2
+  end
+end
+act 'Дворовой праздник':
+  if flag_k4 = 0:
+    flag_k4 = 1
+    rep_peresyp = rep_peresyp + 1
+  end
+end
+act 'Помощь семье':
+  if flag_k5 = 0:
+    flag_k5 = 1
+    rep_humanity = rep_humanity + 2
+  end
+end
+act 'Выбор: переезд ближе к центру':
+  if flag_k6 = 0:
+    flag_k6 = 1
+    money = money - 200
+  end
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

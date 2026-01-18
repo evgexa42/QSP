@@ -1,0 +1,10 @@
+# kyiv_warehouse
+pl 'Склад: стабильная работа.'
+act 'Смена (день)':
+  money = money + 130
+  skill_str = skill_str + 1
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

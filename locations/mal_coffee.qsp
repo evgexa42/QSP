@@ -1,0 +1,12 @@
+# mal_coffee
+pl 'Кофейня для персонала.'
+act 'Кофе (80)':
+  if money >= 80:
+    money = money - 80
+    thirst = thirst + 15
+  end
+end
+act 'Назад':
+  goto 'malina'
+end
+

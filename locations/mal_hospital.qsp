@@ -1,0 +1,10 @@
+# mal_hospital
+pl 'Больница: спокойная зона, помощь персоналу.'
+act 'Подработка на регистрации':
+  money = money + 100
+  rep_humanity = rep_humanity + 1
+end
+act 'Назад':
+  goto 'malina'
+end
+

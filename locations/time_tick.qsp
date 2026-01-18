@@ -1,0 +1,37 @@
+# time_tick
+hour = hour + 1
+if hour >= 24:
+  hour = 0
+  day = day + 1
+end
+if $gender = 'f':
+  menstrual_day = menstrual_day + 1
+  if menstrual_day > 28:
+    menstrual_day = 1
+  end
+  if pregnancy > 0:
+    pregnancy = pregnancy + 1
+  end
+end
+if day > 30:
+  day = 1
+  month = month + 1
+end
+if month > 12:
+  month = 1
+  year = year + 1
+end
+if month <= 2 or month = 12:
+  season = 4
+elseif month <= 5:
+  season = 1
+elseif month <= 8:
+  season = 2
+else
+  season = 3
+end
+pl 'Время: '+hour+' ч., '+day+'.'+month+'.'+year+'. Сезон: '+season+'.'
+act 'Назад':
+  goto 'map'
+end
+

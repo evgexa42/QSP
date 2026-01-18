@@ -1,0 +1,10 @@
+# per_bar
+pl 'Локальный бар: тихо, свои.'
+act 'Подработка':
+  money = money + 90
+  skill_waiter = skill_waiter + 1
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

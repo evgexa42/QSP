@@ -1,0 +1,10 @@
+# ark_parking
+pl 'Парковка: дорогие авто, охрана.'
+act 'Помощь с парковкой':
+  money = money + 150
+  rep_arkadia = rep_arkadia + 1
+end
+act 'Назад':
+  goto 'arkadia'
+end
+

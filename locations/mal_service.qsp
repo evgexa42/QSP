@@ -1,0 +1,10 @@
+# mal_service
+pl 'Служебная зона.'
+act 'Помочь с доставкой':
+  money = money + 80
+  rep_humanity = rep_humanity + 1
+end
+act 'Назад':
+  goto 'malina'
+end
+

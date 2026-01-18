@@ -1,0 +1,16 @@
+# prim_deribas
+pl 'Дерибасовская: фонари, витрины, артисты. Можно гулять и знакомиться.'
+act 'Гулять (настроение +)':
+  rep_primorsky = rep_primorsky + 1
+  sleep = sleep - 2
+end
+act 'Работа промоутером (день)':
+  if hour >= 10 and hour <= 18:
+    money = money + 120
+    skill_courier = skill_courier + 1
+  end
+end
+act 'Назад':
+  goto 'primorsky'
+end
+

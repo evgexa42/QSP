@@ -1,0 +1,12 @@
+# ark_beach_paid
+pl 'Платный пляж: шезлонги, сервис.'
+act 'Вход (300)':
+  if money >= 300:
+    money = money - 300
+    sleep = sleep + 15
+  end
+end
+act 'Назад':
+  goto 'arkadia'
+end
+
