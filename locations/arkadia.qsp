@@ -1,0 +1,43 @@
+# arkadia
+pl 'Аркадия: пляж, лакшери-клубы, дорогие ЖК. Днём солнце, ночью музыка.'
+pl 'Цены: еда 200-400, такси 200-350, аренда 8000-20000, развлечения 400-1200.'
+pl 'NPC: тусовщик, диджей, промоутер, охрана, водитель, бариста, тренер, админ ЖК, курьер, клинер.'
+pl 'День/ночь: пик клубов 19-23, строгий фейс-контроль.'
+
+act 'POI: Пляж бесплатный':
+  goto 'ark_beach_free'
+end
+act 'POI: Пляж платный':
+  goto 'ark_beach_paid'
+end
+act 'POI: VIP-зона':
+  goto 'ark_beach_vip'
+end
+act 'POI: Лакшери-клуб':
+  goto 'ark_club'
+end
+act 'POI: Промо-офис':
+  goto 'ark_promo'
+end
+act 'POI: ЖК-лобби':
+  goto 'ark_jk'
+end
+act 'POI: Кофейня':
+  goto 'ark_coffee'
+end
+act 'POI: Фитнес-зона':
+  goto 'ark_fitness'
+end
+act 'POI: Парковка премиум':
+  goto 'ark_parking'
+end
+act 'POI: Пляжная торговля':
+  goto 'ark_trade'
+end
+act 'Сюжетные линии района':
+  goto 'ark_story'
+end
+act 'Назад':
+  goto 'map'
+end
+

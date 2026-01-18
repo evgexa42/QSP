@@ -1,0 +1,12 @@
+# per_stage
+pl 'Дворовая сцена, местные выступления.'
+act 'Выступить с гитарой':
+  if $guitar = 'yes':
+    money = money + 40
+    rep_peresyp = rep_peresyp + 1
+  end
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

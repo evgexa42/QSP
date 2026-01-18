@@ -1,0 +1,45 @@
+# random_events
+rnd = rand(1,9)
+if rnd = 1:
+  pl 'Уличные музыканты. Можно дать чаевые.'
+  act 'Дать 20':
+    money = money - 20
+    rep_humanity = rep_humanity + 1
+  end
+elseif rnd = 2:
+  pl 'Ссора соседей. Можно вмешаться или пройти.'
+  act 'Вмешаться':
+    rep_neighbors = rep_neighbors + 1
+  end
+elseif rnd = 3:
+  pl 'Проверка документов полицией.'
+  rep_police = rep_police - 1
+elseif rnd = 4:
+  pl 'Потерялся кошелёк. Повезло, нашли часть.'
+  money = money - 50
+elseif rnd = 5:
+  pl 'Туристы просят подсказать дорогу.'
+  rep_primorsky = rep_primorsky + 1
+elseif rnd = 6:
+  pl 'Внезапный дождь у моря. Все разбегаются.'
+  hygiene = hygiene - 5
+elseif rnd = 7:
+  if $gender = 'm' and $legal_status = 'not_registered':
+    pl 'ТЦК: приглашают встать на учёт. Только легальные варианты.'
+    act 'Идти по правилам':
+      $legal_status = 'registered'
+      rep_police = rep_police + 1
+    end
+    act 'Отложить решение':
+      rep_police = rep_police - 1
+    end
+  end
+elseif rnd = 8:
+  pl 'Тревога и отключение света. Город притих.'
+else
+  pl 'Тихий день без событий.'
+end
+act 'Назад':
+  goto 'map'
+end
+

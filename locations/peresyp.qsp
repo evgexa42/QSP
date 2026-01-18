@@ -1,0 +1,43 @@
+# peresyp
+pl 'Пересыпский (Котовского): край карты, дальняя дорога, спальные дворы.'
+pl 'Цены: еда 80-150, такси 150-250, аренда 2500-6000, развлечения 80-200.'
+pl 'NPC: семьянин, студент, водитель, продавец, тренер, старожил, курьер, мастер, охранник, школьник.'
+pl 'День/ночь: вечером тихо, редкие бары, последний транспорт ограничен.'
+
+act 'POI: Спальный двор':
+  goto 'per_yard'
+end
+act 'POI: Конечная маршруток':
+  goto 'per_terminal'
+end
+act 'POI: Локальный рынок':
+  goto 'per_market'
+end
+act 'POI: Спортплощадка':
+  goto 'per_sport'
+end
+act 'POI: Бар по-соседски':
+  goto 'per_bar'
+end
+act 'POI: Сервис ремонтный':
+  goto 'per_service'
+end
+act 'POI: Школа/садик':
+  goto 'per_school'
+end
+act 'POI: Магазин у дома':
+  goto 'per_store'
+end
+act 'POI: Подъезды':
+  goto 'per_entrance'
+end
+act 'POI: Дворовая сцена':
+  goto 'per_stage'
+end
+act 'Сюжетные линии района':
+  goto 'per_story'
+end
+act 'Назад':
+  goto 'map'
+end
+

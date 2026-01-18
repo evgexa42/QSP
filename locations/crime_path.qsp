@@ -1,0 +1,17 @@
+# crime_path
+pl 'Криминальная ветка: только абстрактные решения. Риск и последствия.'
+act 'Принять предложение (абстрактно)':
+  money = money + 300
+  rep_police = rep_police - 2
+  rep_neighbors = rep_neighbors - 1
+end
+act 'Отказаться':
+  rep_humanity = rep_humanity + 1
+end
+act 'Подозрение (последствия)':
+  rep_police = rep_police - 1
+end
+act 'Назад':
+  goto 'map'
+end
+

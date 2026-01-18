@@ -1,0 +1,44 @@
+# ark_story
+pl '6 сюжетных линий Аркадии.'
+act 'Строгий фейс-контроль':
+  if flag_a1 = 0:
+    flag_a1 = 1
+    rep_arkadia = rep_arkadia + 1
+  end
+end
+act 'Промо-ивент с риском репутации':
+  if flag_a2 = 0:
+    flag_a2 = 1
+    rep_club = rep_club + 1
+    rep_police = rep_police - 1
+  end
+end
+act 'Сдача жилья посуточно':
+  if flag_a3 = 0:
+    flag_a3 = 1
+    money = money + 500
+    rep_neighbors = rep_neighbors - 1
+  end
+end
+act 'Срыв вечеринки из-за тревоги':
+  if flag_a4 = 0:
+    flag_a4 = 1
+    rep_club = rep_club - 1
+  end
+end
+act 'Помочь сервису в ЖК':
+  if flag_a5 = 0:
+    flag_a5 = 1
+    rep_arkadia = rep_arkadia + 2
+  end
+end
+act 'Выбор: легальная карьера в клубах':
+  if flag_a6 = 0:
+    flag_a6 = 1
+    rep_club = rep_club + 2
+  end
+end
+act 'Назад':
+  goto 'arkadia'
+end
+

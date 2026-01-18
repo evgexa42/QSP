@@ -1,0 +1,12 @@
+# prim_promo
+pl 'Промо-точка клубов. Ночью горячее.'
+act 'Раздача флаеров (вечер)':
+  if hour >= 18 and hour <= 22:
+    money = money + 100
+    rep_club = rep_club + 1
+  end
+end
+act 'Назад':
+  goto 'primorsky'
+end
+

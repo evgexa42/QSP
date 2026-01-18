@@ -1,0 +1,33 @@
+# relations
+pl 'Отношения: партнер '+$partner+'. Дружба NPC0: '+rel_npc0+'.'
+if $gender = 'f':
+  pl 'Женский цикл: день '+menstrual_day+'. Беременность: '+pregnancy+'.'
+end
+act 'Пригласить на свидание в кафе':
+  if money >= 150:
+    money = money - 150
+    rel_npc0 = rel_npc0 + 2
+    pl 'Нейтральное свидание, тепло и спокойно.'
+  end
+end
+act 'Сделать предложение (если отношения >=5)':
+  if rel_npc0 >= 5:
+    $partner = 'npc0'
+    rep_neighbors = rep_neighbors + 1
+  end
+end
+act 'Развод':
+  if $partner <> 'none':
+    $partner = 'none'
+    rep_neighbors = rep_neighbors - 1
+  end
+end
+act 'Планирование семьи (женщина, отношения >=5)':
+  if $gender = 'f' and rel_npc0 >= 5 and pregnancy = 0:
+    pregnancy = 1
+  end
+end
+act 'Назад':
+  goto 'map'
+end
+

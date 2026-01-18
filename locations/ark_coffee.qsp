@@ -1,0 +1,16 @@
+# ark_coffee
+pl 'Кофейня на ходу.'
+act 'Купить кофе (120)':
+  if money >= 120:
+    money = money - 120
+    thirst = thirst + 20
+  end
+end
+act 'Работа бариста':
+  money = money + 140
+  skill_waiter = skill_waiter + 1
+end
+act 'Назад':
+  goto 'arkadia'
+end
+

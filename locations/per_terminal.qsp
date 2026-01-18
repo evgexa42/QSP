@@ -1,0 +1,10 @@
+# per_terminal
+pl 'Конечная маршруток: расписание и ожидание.'
+act 'Помочь водителю':
+  money = money + 70
+  rep_peresyp = rep_peresyp + 1
+end
+act 'Назад':
+  goto 'peresyp'
+end
+

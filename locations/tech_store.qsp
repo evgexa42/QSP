@@ -1,0 +1,30 @@
+# tech_store
+pl 'Техника: телефон, ПК, камера, микрофон.'
+act 'Купить ПК (5000)':
+  if money >= 5000:
+    money = money - 5000
+    $pc = 'yes'
+  end
+end
+act 'Купить камеру (1500)':
+  if money >= 1500:
+    money = money - 1500
+    $camera = 'yes'
+  end
+end
+act 'Купить микрофон (800)':
+  if money >= 800:
+    money = money - 800
+    $mic = 'yes'
+  end
+end
+act 'Начать стрим (если всё есть)':
+  if $pc = 'yes' and $camera = 'yes' and $mic = 'yes':
+    money = money + 200
+    rep_primorsky = rep_primorsky + 1
+  end
+end
+act 'Назад':
+  goto 'map'
+end
+

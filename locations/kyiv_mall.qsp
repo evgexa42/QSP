@@ -1,0 +1,9 @@
+# kyiv_mall
+pl 'ТЦ: торговля и работа.'
+act 'Подработка продавцом':
+  money = money + 120
+end
+act 'Назад':
+  goto 'kyiv'
+end
+

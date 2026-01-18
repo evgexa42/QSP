@@ -1,0 +1,10 @@
+# prim_fix
+pl 'Мастерская ремонта, мелкие подработки.'
+act 'Подать инструменты':
+  money = money + 90
+  skill_agi = skill_agi + 1
+end
+act 'Назад':
+  goto 'primorsky'
+end
+

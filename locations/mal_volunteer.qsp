@@ -1,0 +1,10 @@
+# mal_volunteer
+pl 'Волонтёрство: доставка вещей.'
+act 'Помочь':
+  rep_humanity = rep_humanity + 2
+  money = money + 50
+end
+act 'Назад':
+  goto 'malina'
+end
+
